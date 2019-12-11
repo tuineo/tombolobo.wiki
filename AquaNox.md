@@ -27,3 +27,36 @@ A single company has long ago monopolized many industries necessary for human su
 玩家的任务是完成一系列与故事有关的战斗任务。在执行任务的过程中，辅助角色会显示更多的支持和故事元素。敌人的范围从敌对船只到外星人或人造生物，例如Bionts。
 
 The player's task is to complete a series of story-related combat missions. During the course of the missions additional support and story elements are revealed by the secondary characters. The enemies range from hostile vessels to alien or artificial life-forms such as Bionts. 
+
+# 集数
+
+Aquanox系列包括以下游戏，该游戏按发布时间从高到低依次列出：
+## 阿基米德王朝
+主条目：阿基米德王朝
+## AquaNox
+
+玩家再次跳入Emerald“ Deadeye” Flint的角色。在击败碧奥特人之后，弗林特再次成为雇佣军，担任碧奥特狩猎工作队的负责人。当他的潜艇“魅魔”在其中一个车站上被盗时，情况变得更糟。游戏开始于弗林特的一位可疑熟人，他给了他一个旧的，几乎没有工作的小潜艇，并执行了几次使他入门的任务。
+
+The player once again jumps into the role of Emerald "Deadeye" Flint. After the Bionts are defeated, Flint goes back to being a mercenary as a leader of a Biont-hunting task-force. Things turn for the worse when his submarine, the Succubus, is stolen on one of the stations. The game begins with one of Flint's dubious acquaintances giving him an old, barely working sub and several missions to get him started.
+
+在整个游戏中，弗林特通过完成任务来赚钱，使他能够购买更好的潜艇，武器和设备。随着玩家在故事情节中的前进，新设备会出现在整个游戏中，可以购买。一般来说，允许玩家每章购买新船和新武器。在站上时，Flint可以与各种角色说话，以获取新的任务并加深游戏的气氛。
+
+Throughout the game, Flint earns money by completing missions, allowing him to purchase better subs, weapons and equipment. The new equipment appears throughout the game, available for purchase, as the player progress in the storyline. Generally speaking, the player is allowed to buy a new boat and a new set of weaponry per chapter. While on stations, Flint can speak with various characters in order to get new missions and deepen the atmosphere of the game.
+
+通过将玩家的视线固定在驾驶舱上，并且只允许在船体安装的大炮上使用两个，简化了以前用各种防御性炮塔升级船只的系统。更改的结果是，潜水艇的控件已经适应了第一人称射击游戏基于鼠标的布局，从而不再需要操纵杆，因此游戏为了提高战斗强度而牺牲了战术深度。这种变化引起了评论者的批评，他们指出开发者的注意力不足以关注视觉效果，而不是其前身的实际游戏玩法。
+
+The former system of upgrading the vessel with a variety of defensive turrets has been simplified by fixing the player's view to the cockpit as well as permitting the usage of only two on hull installed cannons. As the result of this change, the controls of the submarine have been adapted to the first-person shooter's mouse-based layout, removing the need for the joystick, thus the game has compromised its tactical depth in order to increase the intensity of combat. This change has raised critique among the reviewers, stating that the developers' focus fell inadequately on the visual performance rather than the actual gameplay of its predecessor. 
+
+    ...虽然阿基米德王朝是一个复杂的，基于任务的模拟交易和私有化，但AquaNox是一款街机风格的动作游戏，它放弃了或大大简化了这些元素。相比其他水下模拟游戏中更具战术性的战斗，战斗节奏快，与Quake（甚至是铁路射击）的风格更相似。
+    -Desslock（2001-11-30）。 “ AquaNox评论”。 Gamespot.com。
+
+该游戏是支持NVIDIA Geforce 3 Ti图形加速器的第一个完全使用T＆L效果的应用程序之一。
+
+The game was one of the first applications to fully use the T&L effects by supporting the NVIDIA Geforce 3 Ti graphics accelerator.
+
+    考虑到游戏引擎已经被用于推销Nvidia的旗舰GeForce 3视频卡了几个月，因此出色的图形也就不足为奇了。该游戏的设计充分利用了GeForce的所有高端功能及其最新一代的显卡，因此环境看起来很棒。纹理是丰富多彩的，并且非常细致，并且有许多图形上的小细节，例如从您的投射武器击中的水下山丘上剥落下来的碎屑。
+    -Desslock（2001-11-30）。 “ AquaNox评论”。 Gamespot.com。
+
+该游戏包含有关海洋的大量真实信息，例如不同物种的起源，其特征以及人类对潜艇生命的适应性。游戏手册由两章组成，解释了整个故事过程中提到的各种术语和事实。
+
+The game includes a vast amount of true information on oceans, such as origins of different species, their specifics and man's adaptation to submarine life. The game manual consists of two chapters explaining various terms and facts that have been mentioned throughout the course of the story. 
