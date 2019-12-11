@@ -60,3 +60,19 @@ The game was one of the first applications to fully use the T&L effects by suppo
 该游戏包含有关海洋的大量真实信息，例如不同物种的起源，其特征以及人类对潜艇生命的适应性。游戏手册由两章组成，解释了整个故事过程中提到的各种术语和事实。
 
 The game includes a vast amount of true information on oceans, such as origins of different species, their specifics and man's adaptation to submarine life. The game manual consists of two chapters explaining various terms and facts that have been mentioned throughout the course of the story. 
+
+# AquaNox 2：启示录
+
+游戏的情节集中在威廉·德雷克（William Drake）身上，这是古老的贵族工业家的最后残余。在家族企业破产和主人公的祖母去世之后，年轻的威廉·德雷克（William Drake）在最后一艘德雷克企业号货轮上驶向大海。货船很快就被一群佣兵接管，而德雷克则赶出接听遇险电话。在保留自己的生命的同时，由七个入侵者组成的小组抓住了这艘船的控制权，将威廉姆斯的命运束缚在自己的手中。德雷克别无选择，只能与自己的新成员结盟，以期追求最好。
+
+该游戏共有四个独特，可玩和可升级的武装直升机。玩家很可能会根据给定任务的参数切换船只。虽然某些任务需要速度和隐身能力，但其他任务实际上需要重型武器库和厚板。该游戏具有多种射弹武器，一套鱼雷和一系列定向能量武器，包括激光和EMP发射器。鱼雷的战斗与大多数飞行模拟器和太空射击者的导弹交战相似，飞行员有望在其中释放耀斑并执行经典的躲避动作。
+
+通常，跟随在游戏中分布的导航点很简单。可以通过预定义的快捷方式将船上的控件从FPS模式切换到模拟模式，后者的转向方案将鼠标的水平滚动从水平旋转驾驶舱切换为围绕其轴旋转船体。由于深度范围限制，无法到达水面，这将玩家绑定到水下世界，但在战斗中却带来了某些缺点。
+
+为了回应有关在AquaNox中与其他角色互动不佳的批评，在续篇中增加了新的对话系统。在两次任务之间，玩家可以在货轮上以及在大洋城中发起对话。对话的发起是强制性的。但是，由于对话期间没有互动，因此游戏的结果不是开放式的。对话和人物是许多评论家不满的焦点，他们批评它写得不好，最终毫无意义。Gerstmann，Jeff（2003-09-29）。 《 Aquanox 2启示录》。 Gamespot.com.Deim，I。“ Aquanox 2 Revelation评论”。 Gamershell.com。
+# AquaNox：天使的眼泪
+
+AquaNox：《天使的眼泪》是AquaNox 2：Revelation的PlayStation 2重制版。标题没有通过索尼的软件质量保证测试，并且由于JoWood Productions已关闭Massive Development，因此该版本被取消了。
+# AquaNox：后裔
+
+在2014年Gamescom上，Nordic Games展示了Aquanox系列新迭代的技术演示。北欧运动会官员证实，他们正在开发新的游戏版本。该演示是使用虚幻引擎3创建的，展示了一些环境和一个船模型原型以及机库界面。[1]该游戏于2015年9月11日通过Kickstarter成功众筹，筹集了95,979美元，超过了其目标75,000美元。[2]
