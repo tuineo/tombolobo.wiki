@@ -22,8 +22,6 @@ _2412 MHz 2437MHz 2462MHz 2484MHz_
 
 http://s13.sinaimg.cn/mw690/001ZHM0Yzy6KmyKXNE0bc&690
 
-![](http://s13.sinaimg.cn/mw690/001ZHM0Yzy6KmyKXNE0bc&690)
-
 http://s9.sinaimg.cn/mw690/001ZHM0Yzy6KmyNdCAw58&690
 
-![](http://s9.sinaimg.cn/mw690/001ZHM0Yzy6KmyNdCAw58&690)
+http://s3.sinaimg.cn/mw690/001ZHM0Yzy6KmyRCwF4d2&690
