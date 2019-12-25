@@ -5,17 +5,25 @@
 9 	5045 	5040–5050 	
 
 00 10 5000
+
 20 30 5100
+
 40 50 5200
 
 _2412 MHz 2437MHz 2462MHz 2484MHz_
 
 5150-5350 MHz
+
 5470-5725 MHz
+
 5745-5825 MHz
 
 36, 40, 44, 48, 52, 56, 60, 64, 149, 153, 157, 161, 165
 
+http://s13.sinaimg.cn/mw690/001ZHM0Yzy6KmyKXNE0bc&690
+
 ![](http://s13.sinaimg.cn/mw690/001ZHM0Yzy6KmyKXNE0bc&690)
+
+http://s9.sinaimg.cn/mw690/001ZHM0Yzy6KmyNdCAw58&690
 
 ![](http://s9.sinaimg.cn/mw690/001ZHM0Yzy6KmyNdCAw58&690)
