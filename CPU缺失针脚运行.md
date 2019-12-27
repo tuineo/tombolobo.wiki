@@ -2,6 +2,8 @@ LGA1151插槽
 
 内存和显卡金手指缺失
 
+![](https://pic2.zhimg.com/80/v2-6177fd1f543372c68d0c232ffe415238_hd.jpg)
+
 如果断了的是GND VCORE之类的，
 
 少1-2个没关系，
