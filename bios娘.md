@@ -1,8 +1,8 @@
-https://www.techpowerup.com/vgabios/?architecture=AMD&manufacturer=&model=HD+6770&interface=&memType=&memSize=&since=
+_https://www.techpowerup.com/vgabios/?architecture=AMD&manufacturer=&model=HD+6770&interface=&memType=&memSize=&since=_
 
-https://www.techpowerup.com/vgabios/116851/gigabyte-hd6770-1024-110725-1
+_https://www.techpowerup.com/vgabios/116851/gigabyte-hd6770-1024-110725-1_
 
-https://www.techpowerup.com/vgabios/123896/123896
+_https://www.techpowerup.com/vgabios/123896/123896_
 
 Asus 	HD 6770 1024 MB 	2011-04-26 22:46:00 	012.020.000.055.000000 	PCI-E 	850 / 1200 	GDDR5 	Download | Details
 Asus 	HD 6770 1024 MB 	2011-04-26 22:46:00 	012.020.000.055.000000 	PCI-E 	850 / 1200 	GDDR5 	Download | Details
