@@ -19,3 +19,5 @@ Uygurese
 Tibetese
 Mongolese
 Hunese
+Caonese
+Miaonese
