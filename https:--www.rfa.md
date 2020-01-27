@@ -221,3 +221,5 @@ https://www.epochtimes.com/gb/20/1/4/n11768207.htm
 新加坡现首例武汉肺炎 港府提升应对级别
 https://www.epochtimes.com/gb/20/1/6/n11771579.htm
 武汉不明肺炎延烧 泰国菲律宾加强检测旅客
+https://hk.appledaily.com/local/20200125/WOCZ5OND6XKY5E76NCIEBYFZEU/
+【武漢肺炎】首名病人不曾到華南海鮮市場 揭患者死亡率15%如同沙士
