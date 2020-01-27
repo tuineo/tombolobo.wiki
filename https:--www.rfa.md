@@ -249,3 +249,4 @@ https://www.epochtimes.com/gb/20/1/27/n11825379.htm
 500万人疫情期间离开武汉 媒体罕见问责
 https://www.epochtimes.com/gb/20/1/27/n11825853.htm
 武汉肺炎 火化人数知多少？
+https://www.epochtimes.com/gb/tag/%E6%AD%A6%E6%B1%89.html
