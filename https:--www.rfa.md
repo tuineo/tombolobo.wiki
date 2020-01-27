@@ -223,3 +223,11 @@ https://www.epochtimes.com/gb/20/1/6/n11771579.htm
 武汉不明肺炎延烧 泰国菲律宾加强检测旅客
 https://hk.appledaily.com/local/20200125/WOCZ5OND6XKY5E76NCIEBYFZEU/
 【武漢肺炎】首名病人不曾到華南海鮮市場 揭患者死亡率15%如同沙士
+https://www.epochtimes.com/gb/20/1/26/n11823658.htm
+武汉医院到底多紧张 外媒访问揭实情
+https://www.epochtimes.com/gb/20/1/27/n11824233.htm
+从武汉归来 惊讶官方对疫情不动声色
+https://www.epochtimes.com/gb/20/1/27/n11824258.htm
+灾难导致武汉肺炎疫情蔓
+https://www.epochtimes.com/gb/20/1/27/n11824388.htm
+上海136人医疗队在武汉求救 没有饭吃
