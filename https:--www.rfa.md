@@ -284,3 +284,17 @@ https://www.epochtimes.com/gb/20/1/28/n11827953.htm
 将中共五星旗改成5枚冠状病毒 丹媒拒道歉
 https://www.epochtimes.com/gb/20/1/28/n11826900.htm
 湖北等地现成群乌鸦满天飞 北京涌出越冬蚊
+https://www.epochtimes.com/gb/20/1/28/n11828108.htm
+官方公布之外的病例 黄冈男孩突然去世
+https://www.epochtimes.com/gb/20/1/28/n11827942.htm
+直击武汉疫情：官员谎话连篇 隔离者精神崩溃
+https://www.epochtimes.com/gb/20/1/28/n11828240.htm
+独家：武汉每日肺炎死亡者恐不低于200人
+https://www.epochtimes.com/gb/20/1/28/n11828188.htm
+颜丹：虎吃人中禽兽 天灭丧尽天良者
+https://www.epochtimes.com/gb/20/1/28/n11828217.htm
+对抗武汉肺炎疫情 美官员：北京拒美国援助
+https://www.epochtimes.com/gb/20/1/28/n11828091.htm
+湖北医疗用品奇缺 医生用雨衣塑料袋防护
+https://www.epochtimes.com/gb/20/1/28/n11828145.htm
+传中共政治局知疫情或亡党 重点保11城
