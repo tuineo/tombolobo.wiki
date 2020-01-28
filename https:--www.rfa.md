@@ -278,3 +278,5 @@ https://www.epochtimes.com/gb/20/1/28/n11827349.htm
 外媒：武汉肺炎冲击中国经济 曝露弱点
 https://www.epochtimes.com/gb/20/1/28/n11827361.htm
 夏小强：湖北省长和武汉市长异常言行的背后
+https://www.epochtimes.com/gb/20/1/28/n11827244.htm
+再曝肺炎疫情真实情况
