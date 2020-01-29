@@ -298,3 +298,17 @@ https://www.epochtimes.com/gb/20/1/28/n11828091.htm
 湖北医疗用品奇缺 医生用雨衣塑料袋防护
 https://www.epochtimes.com/gb/20/1/28/n11828145.htm
 传中共政治局知疫情或亡党 重点保11城
+
+***
+https://www.epochtimes.com/gb/20/1/28/n11828560.htm
+武汉肺炎黑色幽默段子集锦
+https://www.epochtimes.com/gb/20/1/28/n11827216.htm
+救救他们！武汉市民在封城绝境中自救
+https://www.epochtimes.com/gb/20/1/28/n11828026.htm
+武汉市长将隐瞒疫情责任推给中央的背后
+https://www.epochtimes.com/gb/20/1/28/n11828371.htm
+湖北人偷渡湖南被拦 vs 日本政府感人一幕
+https://www.epochtimes.com/gb/20/1/28/n11828394.htm
+夏林: “爱国病毒”和 “热核武级别瘟疫”
+https://www.epochtimes.com/gb/20/1/28/n11828340.htm
+【热点互动】武汉肺炎严重性 远超官方数据
