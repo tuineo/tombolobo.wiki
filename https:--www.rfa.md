@@ -347,3 +347,5 @@ https://www.epochtimes.com/gb/20/1/29/n11830426.htm
 山东捐武汉350吨蔬菜 被红会卖超市收钱
 https://www.epochtimes.com/gb/20/1/29/n11828763.htm
 称亲自指挥疫情防控 官媒忙删除
+https://www.epochtimes.com/gb/20/1/30/n11831089.htm
+【十字路口】武汉火葬场烧不停？病毒藏诡异
