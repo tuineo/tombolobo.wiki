@@ -391,3 +391,7 @@ https://www.epochtimes.com/gb/20/1/31/n11834741.htm
 武汉肺炎恐冲击经济引发政治效应
 https://www.epochtimes.com/gb/20/1/31/n11834508.htm
 散布谣言的不是8医生 而是武汉警方
+https://www.epochtimes.com/gb/20/1/31/n11833823.htm
+称霸十年政府毫无反思
+https://www.epochtimes.com/gb/20/1/30/n11833469.htm
+武汉肺炎添忧 离岸人民币一度跌破7 
