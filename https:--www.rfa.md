@@ -395,3 +395,5 @@ https://www.epochtimes.com/gb/20/1/31/n11833823.htm
 称霸十年政府毫无反思
 https://www.epochtimes.com/gb/20/1/30/n11833469.htm
 武汉肺炎添忧 离岸人民币一度跌破7 
+https://www.epochtimes.com/gb/20/1/30/n11832330.htm
+家人被隔离 湖北脑性麻痹儿独自在家6天死亡
