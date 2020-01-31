@@ -401,3 +401,12 @@ https://www.epochtimes.com/gb/20/1/30/n11833280.htm
 【新闻看点】昨3件事刷屏 北京遇最难测挑战
 **https://www.epochtimes.com/gb/20/1/17/n11801312.htm**
 【更新】肺炎扩散23国及地区 武汉疫情失控
+https://www.epochtimes.com/gb/17/7/3/n9351118.htm
+
+***
+中共火箭发射连续失败 业内人士析背后原因
+https://www.epochtimes.com/gb/17/6/20/n9284844.htm
+火箭发射失败 官媒罕见报导曝中共撒谎成性
+https://www.epochtimes.com/gb/16/2/5/n4633619.htm
+四川火箭残骸坠地冒剧毒黄烟
+https://www.epochtimes.com/gb/tag/%E7%81%AB%E7%AE%AD%E6%AE%8B%E9%AA%B8.html
