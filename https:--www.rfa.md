@@ -486,3 +486,5 @@ http://www.epochtimes.com/gb/17/6/9/n9246992.htm
 组图：《古拉格绘本》揭苏共种族灭绝罪行
 https://www.epochtimes.com/gb/20/1/30/n11831546.htm
 掩盖疫情如前苏联 中共或步苏共后尘？
+https://www.epochtimes.com/gb/17/9/27/n9674009.htm
+高调“换脸” 分析：背后政治信号明显
