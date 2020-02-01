@@ -478,3 +478,11 @@ https://www.epochtimes.com/gb/17/6/22/n9292999.htm
 神药婆”为何能火爆全国卫视?
 https://www.epochtimes.com/gb/17/7/12/n9379909.htm
 谈G20合影站位，海外网无知且自卑
+
+***
+https://www.epochtimes.com/gb/18/10/3/n10757284.htm
+共产暴政录：苏联红军在东北强奸及兽行
+http://www.epochtimes.com/gb/17/6/9/n9246992.htm
+组图：《古拉格绘本》揭苏共种族灭绝罪行
+https://www.epochtimes.com/gb/20/1/30/n11831546.htm
+掩盖疫情如前苏联 中共或步苏共后尘？
