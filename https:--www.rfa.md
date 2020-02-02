@@ -508,3 +508,11 @@ https://www.epochtimes.com/gb/20/2/2/n11838748.htm
 温州宣布封城与门禁 每户每2日仅准1人外出
 https://www.epochtimes.com/gb/20/2/2/n11838593.htm
 患者吐槽中共官媒报喜不报忧
+
+***
+https://www.epochtimes.com/gb/18/7/31/n10604373.htm
+人民币贬值 中共究竟是刻意还是无奈
+https://www.epochtimes.com/gb/20/2/2/n11838086.htm
+【货币市场】避险货币受青睐 人民币续贬值
+https://www.epochtimes.com/gb/19/8/2/n11425775.htm
+美中贸易战升级 人民币兑美元破7概率上升
