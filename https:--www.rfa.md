@@ -516,3 +516,17 @@ https://www.epochtimes.com/gb/20/2/2/n11838086.htm
 【货币市场】避险货币受青睐 人民币续贬值
 https://www.epochtimes.com/gb/19/8/2/n11425775.htm
 美中贸易战升级 人民币兑美元破7概率上升
+
+***
+https://www.epochtimes.com/gb/18/6/8/n10468069.htm
+辽宁舰重要设备被拆除 陆媒曝其两大致命弱点
+https://www.epochtimes.com/gb/18/4/13/n10301746.htm
+【新闻看点】包子为何没登上辽宁号？
+http://hk.epochtimes.com/news/2019-08-16/41328774
+傳北戴河會議弩張劍拔 王八撂下一句話
+https://www.epochtimes.com/gb/16/7/13/n8096461.htm
+【内幕】2016年北戴河激战（完整版）
+http://hk.epochtimes.com/news/2019-08-20/78785750
+從北戴河打到中南海 特朗普知道北京有兩個中央？
+http://cn.epochtimes.com/gb/19/11/8/n11642758.htm
+中共军队实弹演习 装甲车履带突然断裂泄机密
