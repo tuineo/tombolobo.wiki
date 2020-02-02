@@ -488,3 +488,11 @@ https://www.epochtimes.com/gb/20/1/30/n11831546.htm
 掩盖疫情如前苏联 中共或步苏共后尘？
 https://www.epochtimes.com/gb/17/9/27/n9674009.htm
 高调“换脸” 分析：背后政治信号明显
+
+***
+https://www.epochtimes.com/gb/19/7/7/n11369986.htm
+三峡大坝变形”引关注 景区暂停接游客
+https://www.epochtimes.com/gb/14/12/26/n4326855.htm
+南水北调入京 官媒为“一江污水”漂白
+https://www.epochtimes.com/gb/18/6/26/n10514406.htm
+都江堰违建电站至今未拆的背后
