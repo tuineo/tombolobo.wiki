@@ -559,8 +559,6 @@ https://www.epochtimes.com/gb/20/2/1/n11837369.htm
 https://zh.greatfire.org/
 https://www.epochtimes.com/gb/20/1/31/n11835010.htm
 世卫对武汉肺炎三改其口 背后的中共因素
-https://www.epochtimes.com/b5/20/2/3/n11841060.htm
-武漢「小湯山」醫院內部畫面曝光 如集中營
 
 ***
 https://freewechat.com
@@ -625,3 +623,9 @@ https://bbs.aboluowang.com/forum.php?mod=viewthread&tid=1067951
 光复中南海 王沪宁是个三姓家奴
 https://bbs.aboluowang.com/forum.php?mod=viewthread&tid=1088048
  找背锅侠，中国院士打了WHO总干事的脸 
+
+***
+https://www.epochtimes.com/b5/20/2/3/n11841060.htm
+武漢「小湯山」醫院內部畫面曝光 如集中營
+https://www.epochtimes.com/b5/20/2/1/n11836502.htm
+【拍案驚奇】武漢重症者或被軍管 有另種病毒？
