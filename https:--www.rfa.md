@@ -586,6 +586,16 @@ https://cn.ntdtv.com/gb/2020/02/03/a102768267.html
 实验室管理混乱动物被卖或被吃
 https://cn.ntdtv.com/gb/2020/02/03/a102768078.html
 中共防疫“绝”招：将住户大门焊死
+https://cn.ntdtv.com/gb/2020/02/04/a102768751.html
+武汉肺炎吓坏战狼 华春莹罕见“居家隔离”
+https://cn.ntdtv.com/gb/2020/02/04/a102768583.html
+华春莹说漏嘴 牵出高层隐瞒疫情惊天黑幕
+https://cn.ntdtv.com/gb/2020/02/04/a102768646.html
+七常委被隔离？央视十几分钟画面不见人
+https://cn.ntdtv.com/gb/2020/02/04/a102768758.html
+武汉隔离点内部骇人 千名患者睡通铺
+https://cn.ntdtv.com/gb/火神山医院.htm
+https://cn.ntdtv.com/gb/方舱医院.htm
 
 ***
 https://www.aboluowang.com/2020/0203/1404739.html
