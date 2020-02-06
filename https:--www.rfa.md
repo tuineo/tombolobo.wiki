@@ -698,3 +698,5 @@ https://www.epochtimes.com/gb/20/2/5/n11846494.htm
 联合国被中共逐步改变 专家忧被“赤化”
 https://cn.ntdtv.com/gb/2020/02/05/a102769533.html
 火神山内装曝光挨轰死亡集中营 网批：领导先住
+https://news.ltn.com.tw/news/world/breakingnews/3060283
+武漢肺炎出門打斷腿！中國多地採「最嚴封戶令」
