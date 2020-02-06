@@ -728,3 +728,5 @@ http://the-sun.on.cc/cnt/news/20160331/00407_024.html
 假難民舉手 內地果斷遣返 港府慈悲惹禍
 http://the-sun.on.cc/cnt/news/20160331/00407_026.html
 粵港合作「斬蛇」 摧毀老虎仔團夥
+https://hk.finance.appledaily.com/finance/realtime/article/20160329/54924480
+東方報業：4月1日《太陽報》暫停出版
