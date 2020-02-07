@@ -18,3 +18,9 @@ https://mobile.twitter.com/ReutersCN
 Reuters 路透中文 
 https://mobile.twitter.com/RTIChinese
 RTIChinese 
+https://mobile.twitter.com/hashtag/%E6%96%B9%E6%96%8C?src=hash
+#方斌
+https://mobile.twitter.com/jenniferatntd
+曾錚 Jennifer Zeng 
+https://program-think.blogspot.com/2019/01/Security-Guide-for-Political-Activists.html?m=1
+为啥朝廷总抓不到俺——十年反党活动的安全经验汇总 
