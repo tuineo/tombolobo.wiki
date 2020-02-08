@@ -144,3 +144,9 @@ https://pao-pao.net/tags/78
 翻墙七种武器
 https://www.eff.org/
 电子前哨基金会
+https://web.archive.org/web/20160305071310/http://www.bia.org.tw/style/content/CN-02a/news_detail.asp?id=26468&thelev=2&lang=1&customer_id=1135&name_id=16664
+食品健康資訊：高湯塊裡的祕密
+https://books.google.com.hk/books?id=7ZZwAgAAQBAJ&pg=PA29&dq=%22%E9%A6%99%E7%B2%BE%22+%22%E9%A6%99%E6%96%99%22&hl=en&sa=X&redir_esc=y
+食品安全與香料、色素及防腐劑
+https://zh.wikisource.org/wiki/%E4%B8%AD%E5%9B%BD%EF%BC%8D%E6%99%BA%E5%88%A9%E8%87%AA%E7%94%B1%E8%B4%B8%E6%98%93%E5%8D%8F%E5%AE%9A%E7%A8%8E%E7%9B%AE%E7%A8%8E%E7%8E%87%E8%A1%A8
+中国－智利自由贸易协定税目税率表
