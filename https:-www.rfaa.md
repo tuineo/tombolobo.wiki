@@ -155,3 +155,4 @@ https://tw.news.yahoo.com/amphtml/%E5%BF%AB%E6%96%B0%E8%81%9E-%E8%97%8F%E4%B8%8D
 https://m.facebook.com/theinitium/photos/a.497892530387304/1518606668315880/?type=3
 隨疫情發展，表格將更加龐大，目前的整理方式也並不直觀
 https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Windows/zh
+https://web.archive.org/web/20130122162516/http://en.rsf.org/IMG/pdf/plaquette_uk_bd.pdf
