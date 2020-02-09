@@ -218,3 +218,9 @@ http://www.minghui.org/mh/articles/2020/2/9/疫情中救人不要懈怠-400957.h
 疫情中救人不要懈怠
 https://www.bannedbook.net/forum2/topic6185.html
 709大抓捕报告
+https://www.bannedbook.org/forum55/topic4096.html
+Copyright Switch 插件-WordPress 原创与转载文章显示不同的版权信息
+https://www.bannedbook.org/bnews/topimagenews/20200210/1274068.html
+到底烧什么？中国武汉二氧化硫浓度飙破表！
+https://www.bannedbook.org/bnews/topimagenews/20200210/1274082.html
+火神山职员曝院内状况 每日数百病人军方货车载走 不留记录且有去无回
