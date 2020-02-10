@@ -224,3 +224,10 @@ https://www.bannedbook.org/bnews/topimagenews/20200210/1274068.html
 到底烧什么？中国武汉二氧化硫浓度飙破表！
 https://www.bannedbook.org/bnews/topimagenews/20200210/1274082.html
 火神山职员曝院内状况 每日数百病人军方货车载走 不留记录且有去无回
+https://www.dropbox.com/zh_TW/business/customers/irap
+協助受迫害的難民贏得難民安置官司
+https://refugeerights.org/
+協助受迫害的難民贏得難民安置官司
+https://www.google.com.sg
+https://wikileaks.org/plusd/cables/07USUNNEWYORK679_a.html
+联合国参考台湾的最新情况
