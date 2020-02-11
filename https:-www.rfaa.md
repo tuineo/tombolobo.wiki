@@ -297,3 +297,9 @@ https://pincong.rocks/topic/%E5%8A%A0%E9%80%9F%E4%B8%BB%E4%B9%89
 加速主义
 https://pincong.rocks/article/13338
 贯彻习总指示！河南采用中医应对所有确诊病人。
+https://zh.m.wikiversity.org/wiki/%E6%81%B6%E4%BF%97%E7%BB%B4%E5%9F%BA
+恶俗维基
+https://archive.fo/2PQkr
+恶俗维基
+https://web.archive.org/web/20191004054052/https://zh.wikiversity.org/wiki/%E6%81%B6%E4%BF%97%E7%BB%B4%E5%9F%BA
+恶俗维基
