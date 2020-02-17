@@ -531,3 +531,11 @@ https://pttweb.tw/s/6hn6d
 境管不緊縮 月底前會有7000個感染者入台
 https://pttweb.tw/s/6iBlb
 [問卦] 去關島能說去過美國嗎?
+https://pincong.rocks/article/5489
+科学上网新方法ShadowSocks继任者WireGuard
+
+晚上大概7点开始 到凌晨3 4点高峰期除非你的宽带是电信精品网络，否则都是卡到爆炸，SS SSR都一样
+https://pincong.rocks/question/4127
+14日凌晨电信163出口发生故障？
+https://pincong.rocks/question/18438
+传闻3月1日因开两会断全国外网，断网后你会作什么？
