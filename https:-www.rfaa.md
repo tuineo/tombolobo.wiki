@@ -441,3 +441,81 @@ https://www.epochtimes.com/gb/tag/%E4%BC%AF%E6%9B%BC%E5%84%BF.html
 伯曼儿
 https://www.epochtimes.com/gb/tag/%E9%AB%98%E7%A6%8F.html
 高福
+https://www.epochtimes.com/gb/20/2/16/n11872861.htm
+华春莹对一推文点赞 释中共高层内斗信号
+https://www.epochtimes.com/gb/20/2/16/n11873837.htm
+新冠病毒引发人们质疑世卫与中共关系
+https://www.epochtimes.com/gb/20/2/15/n11871434.htm
+夏小强：风暴来临 习近平公开表示“不背锅”
+https://www.epochtimes.com/gb/20/2/16/n11873510.htm
+中共官媒造假 “中国加油”照并非出自武汉
+**https://www.epochtimes.com/gb/20/2/14/n11869486.htm**
+【新闻看点】疫情发展3可能 北京怪异4动作
+**https://www.epochtimes.com/gb/20/2/13/n11866187.htm**
+分析：武汉确诊人数激增一万三的秘密
+https://www.epochtimes.com/gb/20/2/15/n11871818.htm
+【新闻看点】武汉6个一律 北京等地异象纷呈
+https://www.epochtimes.com/gb/20/2/14/n11867555.htm
+【拍案惊奇】武汉“巨响”成谜 瘟疫何时降温？
+https://www.epochtimes.com/gb/20/2/15/n11871747.htm
+【热点互动】湖北实施“战时管制”意味什么？
+
+就是因为中国的生产它是全球产业链的一个部分，全球产业链依赖的是流通，无论是人员的流通也好、物资的流通也好，这是它的生命线。所以为什么有些产业链转不到其它国家？是因为它们的基础建设不能保证它的物资流通有这么快，当然还有人的训练。我们就讲流通，现在对于疫情的做法是完完全全限制流通，所以这两个本身就是完全不兼容、完全冲突的。
+
+湖北省的省委是管不到十堰市，就是说它是一个半独立的，行政级别上它是属于湖北省来管，但实际上十堰市级别非常高，除了有东风汽车以外，还有一系列的中国导弹制造的基地，还有所谓中国地下核长城的一个出入口。其实很多人可能不知道，中共在毛泽东时代，就是把中国战时的第二指挥中心放在湖北的十堰市。
+
+孝感这个地方也是跟军事指挥中心有关系。中国最重要的一支战备机动部队，也就是军改以前的15军，现在叫做“中国空降部队”，它的军部就在孝感。也就是说中共认为孝感这个地方是中国的几何的中心，也就是用飞机把部队运到任何地方，时间都差不多，大概是这样一个意思。
+
+另外一个地方，是中共空降兵的最重要的地点，首先讲这二个（十堰、孝感）。所以为什么大家看到这个军管首先在这二个地方，我们没有资料说就是因为这个因素，但是我觉得这个因素肯定是非常、非常重要。大家可能不知道，这个十五军就是中国的精锐也是邓小平的嫡系，当时是放在孝感这个地方。中国人都知道的黄继光，就是那个部队的。
+https://www.epochtimes.com/gb/20/2/15/n11871629.htm
+疫情冲击中国制造业 亚洲供应链或大洗牌
+https://www.epochtimes.com/gb/20/2/14/n11870042.htm
+公民记者被失踪 凸显中共压制人权甚于防疫
+https://www.epochtimes.com/gb/20/2/12/n11864235.htm
+【新闻看点】疫情肆虐1.6亿人复工 习在赌博？
+东营网报导了一位叫郭琪琪的女网警，自称“睡4个小时，刷微信20小时”。她说从腊月二十八开始，4个女民警坚守了7个昼夜，困了就去宿舍睡一会，手机也不敢离手。她披露，按照一级舆情预案要求，“从发现不实信息到核实再到辟谣，必须在30分钟内解决”。
+https://www.epochtimes.com/gb/20/2/12/n11863433.htm
+疫情失控 广东急立法授权政府征用私人财产
+https://www.epochtimes.com/gb/20/2/10/n11859619.htm
+超市员工频传感染 武汉市民困守家中吃酱菜
+https://www.epochtimes.com/gb/20/2/12/n11864550.htm
+武汉市长不甘当替罪羊“汉网”挑战北京？
+https://www.epochtimes.com/gb/20/2/12/n11864132.htm
+多省殡葬队赴武汉助收尸 多少真相被隐瞒
+https://www.epochtimes.com/gb/20/2/12/n11862416.htm
+习下死令控疫情与求救帖激增 透露何信息？
+https://www.epochtimes.com/gb/20/2/13/n11867279.htm
+美CDC：新冠或持续到明年 成季节性病毒
+https://www.epochtimes.com/gb/20/2/10/n11859604.htm
+【疫情最前线】病毒突变更致命 恐酿大瘟疫
+
+武汉肺炎比萨斯（SARS）“狡猾得多”，武汉肺炎未必能够在今年夏天受到控制
+https://www.epochtimes.com/gb/20/1/6/n11770894.htm
+袁斌：中共删帖封号有多疯狂？
+https://www.epochtimes.com/gb/19/3/12/n11108837.htm
+网络审查升级 中共的防火墙修到了海外
+https://www.epochtimes.com/gb/19/12/20/n11736211.htm
+仿效香港抗争 网民发起非暴力罢用微信行动
+https://www.epochtimes.com/gb/17/7/26/n9463646.htm
+微信：老大哥也不需要你爱国了，需要你恐惧
+https://www.epochtimes.com/gb/19/12/19/n11733596.htm
+中共操控香港商圈生死 经济早被划黄蓝
+https://www.epochtimes.com/gb/19/12/20/n11734006.htm
+https://www.epochtimes.com/gb/20/2/16/n11873773.htm
+中共要求复工 京粤渝多地员工染武汉肺炎
+https://www.epochtimes.com/gb/tag/%E9%98%B2%E7%81%AB%E5%A2%99.html
+防火墙
+https://www.epochtimes.com/gb/20/2/10/n11859585.htm
+万名医护被派往武汉 江苏团物资被抢惹议
+https://www.epochtimes.com/gb/20/2/10/n11856829.htm
+武汉肺炎疫情失控 北京今“封闭式管理”
+https://www.epochtimes.com/gb/20/2/9/n11856584.htm
+【病毒探源】中共不公布病毒关键数据内幕
+https://www.epochtimes.com/gb/20/1/16/n11798666.htm
+中共疑隐瞒疫情 武汉网友指发烧患者“多到躺地上”
+
+1月16日：日本现首宗病例，大陆网友吐露发烧患者“多到躺地上”
+https://www.epochtimes.com/gb/20/1/23/n11815634.htm
+武汉肺炎来势汹汹 专家：规模至少SARS十倍
+https://www.epochtimes.com/gb/20/1/17/n11801312.htm
+【更新】华春莹泄高层内斗
