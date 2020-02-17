@@ -519,3 +519,15 @@ https://www.epochtimes.com/gb/20/1/23/n11815634.htm
 武汉肺炎来势汹汹 专家：规模至少SARS十倍
 https://www.epochtimes.com/gb/20/1/17/n11801312.htm
 【更新】华春莹泄高层内斗
+https://www.wenxuecity.com/news/2020/02/14/9134276.html
+华春莹发了第一条推特后被网友问：你咋上去的？
+https://pincong.rocks/article/14641
+华春莹要造反了？？？【确认不是高仿账号】
+https://pttweb.tw/s/6HT2W
+[爆卦] 華春瑩支持習近平下台
+https://pttweb.tw/s/6hlON
+世衛組織驚人預言　「全球最終數十億人感染」
+https://pttweb.tw/s/6hn6d
+境管不緊縮 月底前會有7000個感染者入台
+https://pttweb.tw/s/6iBlb
+[問卦] 去關島能說去過美國嗎?
