@@ -630,3 +630,19 @@ https://mobile.twitter.com/CatBus2D/status/1228899547557982208?p=v
 下次点赞类似内容的时候先确认自己登陆的是小号啊
 https://mobile.twitter.com/MFGh2qy2nL3Q9Bh/status/1229405779406417922?p=v
 华春莹女士，你好，有条信息请转达给习近平先生。请习近平先生读一下大乘佛经
+https://mobile.twitter.com/brother_chui/status/1152633770098380800?p=v
+先把宗教打为邪教份子，之后又说宗教信仰自由。前后自相矛盾！
+https://mobile.twitter.com/kangmaizeliang1/status/1228956969416974336?p=v
+扛二百斤麦子走十里山路不換肩
+https://mobile.twitter.com/FanKetchup/status/1228938766238117888?p=v
+用右手刷推的人】 误操作会
+https://mobile.twitter.com/Hua_ChunYing/status/1228599453688332288
+我支持武汉独立
+https://mobile.twitter.com/CPCYouthLeague/status/1002379738550169601?p=v
+
+https://mobile.twitter.com/MagicWangwu/status/1002796458955845632?p=v
+确实不对外扩张和威胁，因为把枪口往里面指了
+https://mobile.twitter.com/H00107650366/status/1021554373871132672?p=v
+不能再多了
+https://pincong.rocks/question/18393
+如何看待疑似明泽本人在品葱上的发言？
