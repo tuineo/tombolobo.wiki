@@ -754,3 +754,41 @@ https://mobile.twitter.com/wuwenhang/status/1227497137677586434/video/1
 前线物资告急，政府人员每天穿着防护服摆拍
 https://mobile.twitter.com/wuwenhang/status/1226347589165076480/video/1
 山东省济宁，给环卫工人发口罩，摆拍完竟然把口罩要了回去！
+https://program-think.blogspot.com/2018/09/Why-You-Should-Switch-from-Chrome-to-Firefox.html
+弃用 Chrome 改用 Firefox 的几点理由——关于 Chrome 69 隐私丑闻的随想 
+https://program-think.blogspot.com/2018/10/How-to-Choose-Firefox-Version.html
+基于安全性考虑，如何选择及切换 Firefox 版本？ 
+https://program-think.blogspot.com/2015/04/Single-Point-of-Failure.html
+聊聊【单点故障】——关于“德国空难”和“李光耀”的随想 
+https://program-think.blogspot.com/2017/12/howto-cover-your-tracks-10.html
+如何隐藏你的踪迹，避免跨省追捕[10]：从【身份隔离】谈谈社会工程学的防范 
+https://program-think.blogspot.com/2010/04/howto-cover-your-tracks-0.html
+
+https://program-think.blogspot.com/2019/05/weekly-share-129.html
+每周转载：中国智商税简史 
+https://program-think.blogspot.com/2009/07/party-pk-internet.html
+党和互联网的较量
+https://program-think.blogspot.com/2010/03/party-control-news-media.html
+关于抹黑 Google——谈谈党国对舆论的操纵手法 
+https://program-think.blogspot.com/2014/11/political-propaganda-become-less-effective.html
+各种迹象显示——党国喉舌正逐渐失去舆论阵地 
+https://program-think.blogspot.com/2014/08/chinese-leaders-power-struggle.html
+党国喉舌反遭多次封杀，朝廷高层权斗日渐激烈 
+https://program-think.blogspot.com/2014/04/big-tigers.html
+为啥周永康案还不公布？另八卦一下后续大老虎的热门人选 
+https://program-think.blogspot.com/2014/10/weekly-share-75.html
+每周转载：党国红人周小平惨遭围观
+https://program-think.blogspot.com/2016/05/weekly-share-101.html
+每周转载：百度广告、莆田系、军队医院（各方报道及网友评论） 
+http://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20190604-%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E5%85%AD%E5%9B%9B%E7%A5%AD%E6%97%A5%E5%BC%82%E5%B8%B8%E7%B4%A7%E5%BC%A0-%E5%8C%97%E4%BA%AC%E7%BB%B4%E7%A8%B3%E5%8D%81%E4%B8%87%E5%B0%8F%E5%BF%83-%E5%8C%97%E4%BA%AC
+天安门广场六四祭日异常紧张 北京维稳十万小心 
+https://cn.nytimes.com/technology/20190703/china-xinjiang-app/
+在新疆，你手机上不能有的内容
+https://www.bbc.com/zhongwen/simp/51222586
+肺炎疫情：新型冠状病毒专题报道
+https://program-think.blogspot.com/search/label/%E6%94%BF%E6%B2%BB
+政治
+https://program-think.blogspot.com/search/label/%E6%94%BF%E6%B2%BB?updated-max=2019-02-25T23%3A52%3A00%2B08%3A00&max-results=20&start=20&by-date=false
+
+https://program-think.blogspot.com/search/label/%E6%97%B6%E4%BA%8B%E8%AF%84%E8%AE%BA
+时事评论
