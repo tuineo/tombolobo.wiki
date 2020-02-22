@@ -867,3 +867,10 @@ https://program-think.blogspot.com/2013/08/korean-war.html
 谈谈真理部对朝鲜战争的忽悠
 https://program-think.blogspot.com/2010/09/censorship-of-images.html
  看看真理部是如何 PS 照片的 
+https://program-think.blogspot.com/2012/01/2011-mass-incidents.html
+ 回顾2011年重大群体事件（多图） 
+https://program-think.blogspot.com/search/label/%E6%94%BF%E6%B2%BB?updated-max=2011-03-08T00%3A19%3A00%2B08%3A00&max-results=20&start=240&by-date=false
+https://program-think.blogspot.com/2011/03/jasmine-revolution-how-to.html
+参加茉莉花集会的注意事项
+https://program-think.blogspot.com/2011/03/jasmine-revolution-306-notice.html
+热烈迎接茉莉花革命的第三轮散步
