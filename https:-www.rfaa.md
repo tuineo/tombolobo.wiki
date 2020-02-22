@@ -1,3 +1,4 @@
+# https://program-think.blogspot.com/search/label/%E6%94%BF%E6%B2%BB?updated-max=2015-04-28T21%3A47%3A00%2B08%3A00&max-results=20&start=80&by-date=false
 https://mobile.twitter.com/tangbaiqiao
 baiqiao tang 唐柏桥 
 https://mobile.twitter.com/remonwangxt
@@ -846,3 +847,23 @@ https://www.epochtimes.com/gb/20/2/21/n11886708.htm
 非常时期 江西上千民众聚集市政府讨血汗钱
 https://www.epochtimes.com/gb/20/2/21/n11886753.htm
 关于新型冠状病毒最容易忽视的七件事
+https://program-think.blogspot.com/2017/10/19th-National-Congress-of-Communist-Party-of-China.html
+八卦一下伟光正的十九大 
+https://program-think.blogspot.com/2013/02/weekly-share-41.html
+每周转载：天朝【御用骇客】是如何暴露的？ 
+https://program-think.blogspot.com/2013/02/chinese-intelligence-agencies.html
+八卦一下天朝党政军的情报机构 
+https://program-think.blogspot.com/2015/08/2015-Tianjin-Explosions.html
+ 看看天朝官僚系统多么低效和无能——天津大爆炸随想 
+https://program-think.blogspot.com/2010/11/sop-of-shanghai-fire.html
+ 党国应对灾难的标准操作流程——以上海大火为例 
+https://program-think.blogspot.com/2013/11/weekly-share-59.html
+ 每周转载：汇总中石化输油管爆炸事故（图片若干、评论若干） 
+https://program-think.blogspot.com/2016/02/weekly-share-97.html
+ 每周转载：不一样的猴年春晚（分享大量网友评论） 
+https://program-think.blogspot.com/2010/09/sino-japanese-war.html
+ 关于抗日战争——谈谈真理部对抗战历史的篡改 
+https://program-think.blogspot.com/2013/08/korean-war.html
+谈谈真理部对朝鲜战争的忽悠
+https://program-think.blogspot.com/2010/09/censorship-of-images.html
+ 看看真理部是如何 PS 照片的 
