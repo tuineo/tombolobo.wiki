@@ -842,3 +842,7 @@ https://www.epochtimes.com/gb/20/2/22/n11887106.htm
 武汉拟再建19家方舱医院 引发民众质疑
 https://www.epochtimes.com/gb/20/2/21/n11886483.htm
 湖北核减确诊病例遭强烈质疑后 被喊停
+https://www.epochtimes.com/gb/20/2/21/n11886708.htm
+非常时期 江西上千民众聚集市政府讨血汗钱
+https://www.epochtimes.com/gb/20/2/21/n11886753.htm
+关于新型冠状病毒最容易忽视的七件事
