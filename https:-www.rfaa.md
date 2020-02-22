@@ -836,3 +836,9 @@ https://www.epochtimes.com/gb/20/2/21/n11886604.htm
 外媒驻华记者：北京保证得越多 老百姓越担心
 https://www.epochtimes.com/gb/ncid280.htm
 天灾人祸
+https://www.epochtimes.com/gb/20/2/22/n11887149.htm
+【拍案惊奇】陆多地爆聚集感染 FBI急订消毒品
+https://www.epochtimes.com/gb/20/2/22/n11887106.htm
+武汉拟再建19家方舱医院 引发民众质疑
+https://www.epochtimes.com/gb/20/2/21/n11886483.htm
+湖北核减确诊病例遭强烈质疑后 被喊停
