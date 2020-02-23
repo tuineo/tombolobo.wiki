@@ -886,4 +886,10 @@ https://program-think.blogspot.com/2018/10/weekly-share-126.html
 https://program-think.blogspot.com/2018/11/African-Swine-Fever-in-China.html
  扫盲非洲猪瘟，点评中国疫情 
 https://program-think.blogspot.com/search/label/%E6%97%B6%E4%BA%8B%E8%AF%84%E8%AE%BA?updated-max=2019-04-11T14%3A58%3A00%2B08%3A00&max-results=20&start=20&by-date=false
+
 https://program-think.blogspot.com/search/label/%E7%8E%AF%E4%BF%9D
+
+https://www.epochtimes.com/gb/20/2/22/n11888487.htm
+夏小强：警报！从中共官方新闻发现疫情真相
+https://www.epochtimes.com/gb/20/2/22/n11887125.htm
+【独家】湖北公文曝基层防疫人员成传染源
