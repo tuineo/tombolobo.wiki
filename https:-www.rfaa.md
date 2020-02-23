@@ -877,3 +877,13 @@ https://program-think.blogspot.com/2011/03/jasmine-revolution-306-notice.html
 **https://pincong.rocks/question/22**
 现在品葱活跃人数超不超过10人？
 https://pincong.rocks/topic/%E7%BF%BB%E8%BD%A6%E6%96%B0%E9%97%BB
+https://program-think.blogspot.com/2016/09/About-WoSign.html
+老流氓 CNNIC 的接班人——聊聊“沃通/WoSign”
+https://program-think.blogspot.com/2019/03/weekly-share-128.html
+ 每周转载：关于盐城市响水县的化工大爆炸（相关报道和网友评论，多图） 
+https://program-think.blogspot.com/2018/10/weekly-share-126.html
+ 每周转载：汇市的三个咒符（人民币汇率、官方外汇储备、中国持有的美国国债） 
+https://program-think.blogspot.com/2018/11/African-Swine-Fever-in-China.html
+ 扫盲非洲猪瘟，点评中国疫情 
+https://program-think.blogspot.com/search/label/%E6%97%B6%E4%BA%8B%E8%AF%84%E8%AE%BA?updated-max=2019-04-11T14%3A58%3A00%2B08%3A00&max-results=20&start=20&by-date=false
+https://program-think.blogspot.com/search/label/%E7%8E%AF%E4%BF%9D
