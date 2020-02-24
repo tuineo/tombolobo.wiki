@@ -893,3 +893,7 @@ https://www.epochtimes.com/gb/20/2/22/n11888487.htm
 夏小强：警报！从中共官方新闻发现疫情真相
 https://www.epochtimes.com/gb/20/2/22/n11887125.htm
 【独家】湖北公文曝基层防疫人员成传染源
+http://ccpsecretorigin.blog.epochtimes.com/article/show?articleid=42847
+胡锦涛十八大结束前突袭江泽民
+http://ccpsecretorigin.blog.epochtimes.com/article/show?articleid=50956
+胡春华请辞讲了真话：中共全面黑社会化
