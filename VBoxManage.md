@@ -1,0 +1,1 @@
+"C:\Program Files\Oracle\VirtualBox\VBoxManage.exe" internalcommands createrawvmdk -filename "C:\Users\xaiomamaa.vmdk" -rawdisk \\.\PhysicalDrive1
