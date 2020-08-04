@@ -1,0 +1,11 @@
+        - MiniConda3 will be installed in '/home/xiaomama/miniconda33'
+        - MiniConda3 will be added to your PATH
+        - Conda Environment 'faceswapp' will be created.
+        - Faceswap will be installed in '/home/xiaomama/faceswapq'
+        - Installing for 'cpu'
+
+        - MiniConda3 will be installed in '/home/xiaomama/miniconda34'
+        - MiniConda3 will be added to your PATH
+        - Conda Environment 'faceswappp' will be created.
+        - Faceswap will be installed in '/home/xiaomama/faceswapqq'
+        - Installing for 'cpu'
